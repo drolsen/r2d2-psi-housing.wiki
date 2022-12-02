@@ -16,7 +16,17 @@ Next we take the jig and bottom layer over to our dome holes; pop the jig throug
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315534893_528478672517076_4788210642744754869_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316087040_1824940477864662_292982772403509452_n.jpg)
 
-## Stacking Layers
+## Assembling Layers and Stack Order
 Here is a visual guide to show you how front and back layers should stack up:
 
 [![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/video-thumb.jpg)](https://youtu.be/gUK0C_8WtIw)
+
+If a number system for the layers works better for you, the aluminum cut order should have a itemized list that shows you the names of each purchased drawing starting with layer 0 on up. (0 layer being the ring that is closest to dome).
+
+Acrylic diffusers (purchased separately) are stabilized laterally by means of an o-ring, but its the stacking order of rings that also prevented diffusers from being pushed into the housing. So take note that layer 0 mounts to dome, layer 1 makes diffuser flush with rings and layer 3 locks diffusers in. 
+
+The PCB layers are indented to also lock the PCB into place, so one ring is slightly smaller than PCB and gets stacked first. Next ring is to fit around PCB (may need sanding) and be equal thickness to PCB. Last layer locks not just PCB but all rings into place.
+
+DO NOT TURN OR TWIST PCB ONCE LOCKED DOWN. THIS WILL RESULT IN SCRATCHES AND DAMAGE TO PCB.
+
+Lastly the top nuts should be screwed down on top of our tiny o-rings creating a vibration resistance nut that requires no lock tight or nylon nuts.
