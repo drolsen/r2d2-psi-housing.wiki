@@ -16,6 +16,8 @@ Next we take the jig and bottom layer over to our dome holes; pop the jig throug
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315534893_528478672517076_4788210642744754869_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316087040_1824940477864662_292982772403509452_n.jpg)
 
+_Note: Do not put the dome details back on / over the mount holes just yet, you will want to make sure you can assemble the whole housing to dome and that lights work prior to putting dome details back on._
+
 ## Assembling Layers and Stack Order
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316489940_1278378579679596_3126040312519112181_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316732652_852991782784466_4717962004859667207_n.jpg)
