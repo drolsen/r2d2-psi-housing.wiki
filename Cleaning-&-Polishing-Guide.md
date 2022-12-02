@@ -1,4 +1,3 @@
-## Cleaning Aluminum Cuts
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317478583_456507186639810_4084994479055552762_n.jpg)
 
 Once you have your cuts in hand, its time to clean them up.
