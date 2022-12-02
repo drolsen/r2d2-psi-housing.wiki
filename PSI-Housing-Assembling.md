@@ -30,6 +30,8 @@ Acrylic diffusers (purchased separately) are stabilized laterally by means of an
 
 The PCB layers are indented to also lock the PCB into place, so one ring is slightly smaller than PCB and gets stacked first. Next ring is to fit around PCB (may need sanding) and be equal thickness to PCB. Last layer locks not just PCB but all rings into place.
 
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315522388_1263572757759164_3215750633168595624_n.jpg)
+
 DO NOT TURN OR TWIST PCB ONCE LOCKED DOWN. THIS WILL RESULT IN SCRATCHES AND DAMAGE TO PCB.
 
 Lastly the top nuts should be screwed down on top of our tiny o-rings creating a vibration resistance nut that requires no lock tight or nylon nuts.
