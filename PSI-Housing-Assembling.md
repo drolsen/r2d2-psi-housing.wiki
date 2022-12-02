@@ -17,6 +17,9 @@ Next we take the jig and bottom layer over to our dome holes; pop the jig throug
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316087040_1824940477864662_292982772403509452_n.jpg)
 
 ## Assembling Layers and Stack Order
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316489940_1278378579679596_3126040312519112181_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316732652_852991782784466_4717962004859667207_n.jpg)
+
 Here is a visual guide to show you how front and back layers should stack up:
 
 [![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/video-thumb.jpg)](https://youtu.be/gUK0C_8WtIw)
