@@ -11,7 +11,7 @@ Next you will want to take your bottom layer and pop it onto the jig like so:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316367307_855863702221414_1605695069308182927_n.jpg)
 (Please note some sanding of the jig might be needed to get things to fit on it.)
 
-Next we take the jig and bottom layer over to our dome holes; pop the jig through the holes, ensure we have holes where the should be and drill your mount holes / counter sing:
+Next we take the jig and bottom layer over to our dome holes; pop the jig through the holes, ensure we have holes where the should be and drill your mount holes / counter sing. Make sure you are using front ring / jig for front hole, back ring / jig for back hole before drilling into dome:
 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315534893_528478672517076_4788210642744754869_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316087040_1824940477864662_292982772403509452_n.jpg)
