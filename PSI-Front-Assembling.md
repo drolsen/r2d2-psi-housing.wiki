@@ -18,4 +18,5 @@ Next we take the jig and bottom layer over to our dome holes; pop the jig throug
 
 ## Stacking Layers
 Here is a visual guide to show you how front and back layers should stack up:
-![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/video-thumb.jpg)
+
+[![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/video-thumb.jpg)](https://youtu.be/gUK0C_8WtIw)
