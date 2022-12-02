@@ -1,1 +1,42 @@
-Soon!
+## Cleaning Aluminum Cuts
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317478583_456507186639810_4084994479055552762_n.jpg)
+
+Once you have your cuts in hand, its time to clean them up.
+This step is important cause without a clean surface between the layers, you will find light bleeding or edges that can harm your PCBs.
+
+We will start by deburring the edges using a metal file:
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317177336_1185968712298408_5574252464358025763_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317329412_3311646522444484_2036861240808660471_n.jpg)
+
+You don't need to go crazy on this step, just light little brushes with the metal file until you can run your finger on the edges and it feels smooth and flush.
+
+Next, using some 400 grit sand paper we will want to clean up the faces and sides as these will be rough and contain little notches where the laser started and stopped its cutting process:
+
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317520982_818996802541336_5578866717700198610_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316576586_696736048454035_4671262548437160852_n.jpg)
+
+You can really see how much cleanup work is needed on these thicker cuts, so take your time on these and get them smoother:
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317488438_636976604889232_994542107081515105_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317329783_481918084036277_5074315131338129787_n.jpg)
+
+## Counter Sink Ring Holes
+Great, before we polish up our now sanded rings lets counter sing our front and back's layer 1 rings where the 4 bolts (3 on front) will be inserted that holds all our rings laterally.
+
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317585723_1148874575999747_225624451732801638_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317632328_5664496096965781_976760737828078173_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317855712_868771141136279_2513213613620144383_n.jpg)
+
+Make sure you are only counter sinking the holes for our bolts that will laterally be holding all our rings together (4 holes on back, 3 holes on front), not the two holes that are used to mount the housings to dome, as these should be flat for the hex nut to sit on.
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317583607_1552515985251612_5706954904538173386_n.jpg)
+
+## Polishing Rings
+While it might not seem important, you will want to polish these rings up to create as much of a mirror chrome finish on the inside of the stacked rings as possible. The more chrome and polished finish, but more photons will bounce around and back out the dome holes.
+
+I personally like to use cape code polishing micro fiber cloths cause it works really well, and has no harsh order but instead smells like vanilla:
+
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317267080_3286048298329261_2905969827988001273_n.jpg)
+
+Process is pretty simple, just keep wiping the faces of the rings with the provided rang until you see black coming off the part (oxide layer coming off), then wash part with soap and hot water. Keep polishing until finish is a chrome like mirror finish the best of your ability. Please note that if you are having a hard time getting sand paper scratches out, you might go back and try using a scotch bright pad to the rings, then polish them up.
+
+With that all done you are now ready to [mount housings to dome and assemble rings](https://github.com/drolsen/r2d2-psi-housing/wiki/PSI-Housing-Assembling):
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315898095_813747209856105_5100414728027756140_n.jpg)
