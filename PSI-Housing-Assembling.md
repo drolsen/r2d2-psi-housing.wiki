@@ -1,4 +1,4 @@
-## Alignment Jigs
+## Alignment Jigs for drilling
 When done deburring and polishing your housing parts, its time to assemble and mount to your aluminum dome.
 Start by taking your two alignment jig acrylic parts and running a purchased M3 screw slowly (will be a tight fit) through both layers until it becomes one part.
 
