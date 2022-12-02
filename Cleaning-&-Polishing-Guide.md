@@ -3,12 +3,14 @@
 Once you have your cuts in hand, its time to clean them up.
 This step is important cause without a clean surface between the layers, you will find light bleeding or edges that can harm your PCBs.
 
-We will start by deburring the edges using a metal file:
+## Deburring Edges
+The rings were too small for the metal cutting service to feed through their deburring machine, so we had to do it by hand. We will start by deburring the edges using a metal file.:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317177336_1185968712298408_5574252464358025763_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317329412_3311646522444484_2036861240808660471_n.jpg)
 
-You don't need to go crazy on this step, just light little brushes with the metal file until you can run your finger on the edges and it feels smooth and flush.
+You don't need to go crazy on this step, just light little brushes with the metal file until you can run your finger on the edges and it feels smooth and flush on both side.
 
+## Sanding Faces and Notches
 Next, using some 400 grit sand paper we will want to clean up the faces and sides as these will be rough and contain little notches where the laser started and stopped its cutting process:
 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317520982_818996802541336_5578866717700198610_n.jpg)
