@@ -1,3 +1,6 @@
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317602915_5771898226223472_3219320532508793979_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317725599_5808685375849229_5030683839114169560_n.jpg)
+
 ## Alignment Jigs for drilling
 When done deburring and polishing your housing parts, its time to assemble and mount to your aluminum dome.
 Start by taking your two alignment jig acrylic parts and running a purchased M3 screw slowly (will be a tight fit) through both layers until it becomes one part.
