@@ -1,4 +1,4 @@
-## Mounting Alignment Jigs
+## Alignment Jigs
 When done deburring and polishing your housing parts, its time to assemble and mount to your aluminum dome.
 Start by taking your two alignment jig acrylic parts and running a purchased M3 screw slowly (will be a tight fit) through both layers until it becomes one part.
 
@@ -20,12 +20,14 @@ Next we take the jig and bottom layer over to our dome holes; pop the jig throug
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316489940_1278378579679596_3126040312519112181_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316732652_852991782784466_4717962004859667207_n.jpg)
 
+## Visual Stacking Guide
 Here is a visual guide to show you how front and back layers should stack up:
 
 [![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/video-thumb.jpg)](https://youtu.be/gUK0C_8WtIw)
 
 If a number system for the layers works better for you, the aluminum cut order should have a itemized list that shows you the names of each purchased drawing starting with layer 0 on up. (0 layer being the ring that is closest to dome).
 
+## Assembling Notes
 Acrylic diffusers (purchased separately) are stabilized laterally by means of an o-ring, but its the stacking order of rings that also prevented diffusers from being pushed into the housing. So take note that layer 0 mounts to dome, layer 1 makes diffuser flush with rings and layer 3 locks diffusers in. 
 
 The PCB layers are indented to also lock the PCB into place, so one ring is slightly smaller than PCB and gets stacked first. Next ring is to fit around PCB (may need sanding) and be equal thickness to PCB. Last layer locks not just PCB but all rings into place.
