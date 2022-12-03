@@ -39,11 +39,10 @@ That said, the back housing more so than front is less flush due to the mount ho
 To make this better you will want to file down the mount holes on housing (layer that touches the dome) down a tad:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315528550_1184494865501536_3672696539536000707_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316061524_1541868486258607_4894413340764290409_n.jpg)
-![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317611805_706706600796433_8766305813969602526_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317853364_467847415460200_359787890065983652_n.jpg)
 
 Again this really only needed to be done on the back housing, but once done you should have it sit better in the dome like so:
-![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315530232_668500924735396_929218687520530503_n.jpg)
-![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/3317611805_706706600796433_8766305813969602526_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317611805_706706600796433_8766305813969602526_n.jpg)
 
 ## Polishing Rings
 While it might not seem important, you will want to polish these rings up to create as much of a mirror chrome finish on the inside of the stacked rings as possible. The more chrome and polished finish, but more photons will bounce around and back out the dome holes.
