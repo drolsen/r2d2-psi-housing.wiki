@@ -34,7 +34,8 @@ If a number system for the layers works better for you, the aluminum cut order s
 
 ## Recommended Additional Diffusers & Slop Fixing
 
-While the Revvek diffuser has a lateral movement prevention by means of the o-ring around it, it does have a little play in the back and forth movement. This is intended to be filled with some additional diffusers cut from a plastic milk jug, or wax paper on top of the sanding process of the Revvek diffuser. Just to be super clear additional diffusers are recommended in addition to the sanding of the Revvek diffuser. 
+While the Revvek diffuser has a lateral movement prevention by means of the o-ring around it, it does have a little play in the back and forth movement. This is intended to be filled with some additional diffusers cut from a plastic milk jug, or wax paper. 
+**Just to be super clear, additional diffusers are highly recommended; even in addition to the sanding of the Revvek diffuser. **
 
 For the best results, I recommend the milk jug HDPE plastic, as it offers a tad more thickness than wax paper and is easier to shape:
 
