@@ -1,5 +1,8 @@
 Welcome to the comprehensive guide to prepping and assembling open source R2D2 PSI light housing aluminum cuts.
 
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317478583_456507186639810_4084994479055552762_n.jpg)
+
+## Tools
 If you have already purchased the aluminum cuts and hardware for the housings the following is a list of tools you will need to complete the cleaning and installing of the housings:
 
 - Screwdriver
@@ -11,6 +14,6 @@ If you have already purchased the aluminum cuts and hardware for the housings th
 - Optional Wax Paper (used for additional diffusing of light if needed)
 - Packing tape (used to protect PCBs from metal rings)
 
-
+## Guides
 [Start with cleaning guide.](https://github.com/drolsen/r2d2-psi-housing/wiki/Cleaning-&-Polishing-Guide)
 [Then move onto assembly guide.](https://github.com/drolsen/r2d2-psi-housing/wiki/PSI-Housing-Assembling)
