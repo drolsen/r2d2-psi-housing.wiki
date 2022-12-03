@@ -57,7 +57,10 @@ My tape wasn't wide enough, so each face gets two strips of tape and trimmed:
 When the time comes, make sure you have your PCB aligned correctly before wedging it into place with hex nuts and top layers. You do not want to twist the PCB into place after having wedged it down with hex nuts as you may cause damage to the PCB or laminated layers.
 
 ## Dome Curve
-The curvature of the dome does not allow the housing to be 100% flush with dome surface and is the main reason for the o-rings around our diffuser. That said, the back housing more so than front is less flush due to the mount hole placement. To make this better you will want to file down the mount holes on housing (layer that touches the dome) down a tad:
+The curvature of the dome does not allow the housing to be 100% flush with dome surface and is the main reason for the o-rings around our diffuser. 
+That said, the back housing more so than front is less flush due to the mount hole placement. 
+
+To make this better you will want to file down the mount holes on housing (layer that touches the dome) down a tad:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315528550_1184494865501536_3672696539536000707_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316061524_1541868486258607_4894413340764290409_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317853364_467847415460200_359787890065983652_n.jpg)
