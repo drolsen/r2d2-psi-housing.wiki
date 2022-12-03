@@ -33,11 +33,11 @@ Make sure you are only counter sinking the holes for our bolts that will lateral
 ## Polishing Rings
 While it might not seem important, you will want to polish these rings up to create as much of a mirror chrome finish on the inside of the stacked rings as possible. The more chrome and polished finish, but more photons will bounce around and back out the dome holes.
 
-I personally like to use cape code polishing micro fiber cloths cause it works really well, and has no harsh order but instead smells like vanilla:
+I personally like to use cape code polishing micro fiber cloths cause it works really well, and has no harsh odor, but instead smells like vanilla:
 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317267080_3286048298329261_2905969827988001273_n.jpg)
 
-Process is pretty simple, just keep wiping the faces of the rings with the provided rang until you see black coming off the part (oxide layer coming off), then wash part with soap and hot water. Keep polishing until finish is a chrome like mirror finish the best of your ability. Please note that if you are having a hard time getting sand paper scratches out, you might go back and try using a scotch bright pad to the rings, then polish them up.
+Process is pretty simple, just keep wiping the faces of the rings with the provided rag until you see black coming off the part (oxide layer coming off), then wash part with soap and hot water. Keep polishing until finish is a chrome like mirror finish the best of your ability. Please note that if you are having a hard time getting sand paper scratches out, you might go back and try using a scotch bright pad to the rings, then polish them up.
 
 With that all done you are now ready to [mount housings to dome and assemble rings](https://github.com/drolsen/r2d2-psi-housing/wiki/PSI-Housing-Assembling):
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315898095_813747209856105_5100414728027756140_n.jpg)
