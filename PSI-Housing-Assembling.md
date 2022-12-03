@@ -32,6 +32,43 @@ Here is a visual guide to show you how front and back layers should stack up:
 
 If a number system for the layers works better for you, the aluminum cut order should have a itemized list that shows you the names of each purchased drawing starting with layer 0 on up. (0 layer being the ring that is closest to dome).
 
+## Recommended Additional Diffusers & Slop Fixing
+
+While the Revvek diffuser has a lateral movement prevention by means of the o-ring around it, it does have a little play in the back and forth movement. This is intended to be filled with some additional diffusers cut from a plastic milk jug, or wax paper on top of the sanding process of the Revvek diffuser. Just to be super clear additional diffusers are recommended in addition to the sanding of the Revvek diffuser. 
+
+For the best results, I recommend the milk jug HDPE plastic, as it offers a tad more thickness than wax paper and is easier to shape:
+
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317807973_668724748299323_2602901868506754770_n.jpg)
+
+However if you don't have access to a milk jug, wax paper works too but you will need 4 or 5 layers to match the thickness of a milk jug HDPE.
+
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317812521_709400770372802_297146735982680340_n.jpg)
+
+Start by taking the bottom ring of both front and back (ring that touches inner dome surfaces) and place it on the jug or wax paper and trace the inner diameter:
+
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317812525_840580153942973_990869267024618319_n.jpg)
+
+Once traced, over cut the line just to get the part off the jug, then do a second cut much closer if not on the line:
+
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317938410_435066142171745_6577392837624466024_n.jpg)
+
+Now using some sand paper, sand down the edges till its smooth, round and fits into the inner diameter of the bottom rings:
+
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/318019366_459263869657243_5302097468443686604_n.jpg)
+
+You will want two layers of this diffuse if using HDPE, 4 or 5 layers if wax paper:
+
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317684942_2814671452000433_2856938614803422810_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317788225_1293438171509267_840472241200818869_n.jpg)
+
+Slip both layers into the bottom ring before the Revvek diffuser like so:
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317832927_547246733505488_8044806570983803111_n.jpg)
+
+Then the Revvek diffuser and o-ring:
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317581790_662828062004403_2579013502187709643_n.jpg)
+
+And now any slop in back and forth direction of diffuser is now eliminated and you have the needed diffuse to disperse hot spots from LEDs.
+
 ## Assembling Notes
 Acrylic diffusers (purchased separately) are stabilized laterally by means of an o-ring, but its the stacking order of rings that also prevented diffusers from being pushed into the housing. So take note that layer 0 mounts to dome, layer 1 makes diffuser flush with rings and layer 3 locks diffusers in. 
 
