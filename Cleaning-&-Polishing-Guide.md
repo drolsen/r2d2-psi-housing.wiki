@@ -4,7 +4,8 @@ Once you have your cuts in hand, its time to clean them up.
 This step is important cause without a clean surface between the layers, you will find light bleeding or edges that can harm your PCBs.
 
 ## Deburring Edges
-The rings were too small for the metal cutting service to feed through their deburring machine, so we had to do it by hand. We will start by deburring the edges using a metal file.:
+The rings were too small for the metal cutting service to feed through their deburring machine, so we had to do it by hand. We will start by deburring the edges using a metal file:
+
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317177336_1185968712298408_5574252464358025763_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317329412_3311646522444484_2036861240808660471_n.jpg)
 
