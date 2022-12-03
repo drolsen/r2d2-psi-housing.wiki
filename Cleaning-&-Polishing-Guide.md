@@ -32,6 +32,19 @@ Great, before we polish up our now sanded rings lets counter sing our front and 
 Make sure you are only counter sinking the holes for our bolts that will laterally be holding all our rings together (4 holes on back, 3 holes on front), not the two holes that are used to mount the housings to dome, as these should be flat for the hex nut to sit on.
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317583607_1552515985251612_5706954904538173386_n.jpg)
 
+## Dome Curve
+The curvature of the dome does not allow the housing to be 100% flush with dome surface and is the main reason for the o-rings around our diffuser. 
+That said, the back housing more so than front is less flush due to the mount hole placement. 
+
+To make this better you will want to file down the mount holes on housing (layer that touches the dome) down a tad:
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315528550_1184494865501536_3672696539536000707_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316061524_1541868486258607_4894413340764290409_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317611805_706706600796433_8766305813969602526_n.jpg)
+
+Again this really only needed to be done on the back housing, but once done you should have it sit better in the dome like so:
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315530232_668500924735396_929218687520530503_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/3317611805_706706600796433_8766305813969602526_n.jpg)
+
 ## Polishing Rings
 While it might not seem important, you will want to polish these rings up to create as much of a mirror chrome finish on the inside of the stacked rings as possible. The more chrome and polished finish, but more photons will bounce around and back out the dome holes.
 
@@ -55,19 +68,6 @@ My tape wasn't wide enough, so each face gets two strips of tape and trimmed:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317094268_512909630795330_2491210018818808763_n.jpg)
 
 When the time comes, make sure you have your PCB aligned correctly before wedging it into place with hex nuts and top layers. You do not want to twist the PCB into place after having wedged it down with hex nuts as you may cause damage to the PCB or laminated layers.
-
-## Dome Curve
-The curvature of the dome does not allow the housing to be 100% flush with dome surface and is the main reason for the o-rings around our diffuser. 
-That said, the back housing more so than front is less flush due to the mount hole placement. 
-
-To make this better you will want to file down the mount holes on housing (layer that touches the dome) down a tad:
-![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315528550_1184494865501536_3672696539536000707_n.jpg)
-![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316061524_1541868486258607_4894413340764290409_n.jpg)
-![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317853364_467847415460200_359787890065983652_n.jpg)
-
-Again this really only needed to be done on the back housing, but once done you should have it sit better in the dome like so:
-![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315530232_668500924735396_929218687520530503_n.jpg)
-![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/3317611805_706706600796433_8766305813969602526_n.jpg)
 
 ## Begin assembly 
 With that all done you are now ready to [mount housings to dome and assemble rings](https://github.com/drolsen/r2d2-psi-housing/wiki/PSI-Housing-Assembling)
