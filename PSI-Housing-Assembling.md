@@ -38,11 +38,12 @@ While the Revvek diffuser has a lateral movement prevention by means of the o-ri
 
 **Just to be super clear, additional diffusers are highly recommended; even in addition to the sanding of the Revvek diffuser.**
 
-For the best results, I recommend the milk jug HDPE plastic, as it offers a tad more thickness than wax paper and is easier to shape:
+For the best results, I recommend the milk jug HDPE plastic. HDPE as it offers a tad more thickness than wax paper and is easier to shape. 
+However wax paper offers less thickness, so if spacing becomes an issue when you more light diffuse:
 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317807973_668724748299323_2602901868506754770_n.jpg)
 
-However if you don't have access to a milk jug, wax paper works too but you will need 4 or 5 layers to match the thickness of a milk jug HDPE.
+If you don't have access to a milk jug, wax paper works too but you will need 6 to 8 layers to match the thickness of a milk jug HDPE.
 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317812521_709400770372802_297146735982680340_n.jpg)
 
@@ -58,7 +59,7 @@ Now using some sand paper, sand down the edges till its smooth, round and fits i
 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/318019366_459263869657243_5302097468443686604_n.jpg)
 
-You will want two layers of this diffuse if using HDPE, 4 or 5 layers if wax paper:
+You will want 3 or 4 layers of this if using HDPE, 6 to 8 layers if wax paper:
 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317684942_2814671452000433_2856938614803422810_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317788225_1293438171509267_840472241200818869_n.jpg)
