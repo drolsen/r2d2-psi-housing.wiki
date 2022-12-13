@@ -14,8 +14,14 @@ Next you will want to take your bottom layer and pop it onto the jig like so:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316367307_855863702221414_1605695069308182927_n.jpg)
 (Please note some sanding of the jig might be needed to get things to fit on it.)
 
-Next we take the jig and bottom layer over to our dome holes; pop the jig through the holes, ensure we have holes where the should be and drill your mount holes / counter sing. Make sure you are using front ring / jig for front hole, back ring / jig for back hole before drilling into dome:
+Next we take the jig and bottom layer over to our dome holes; pop the jig through them into the dome. The front's jig's alignment has a lot of wiggle room to fit next to the holoprojector mount variants out there, however the back jig needs to be aligned precisely. 
 
+On the back mount ring/jig, pay close attention that one of the mount holes is offset further than the other; this is to ensure that mount holes fall under the PSI's outer dome detail. So before drilling, ensure you have the back jig in the correct orientation (longer mount hole should be closer to dome edge, shorter should be closer to dome top):
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315534893_528478672517076_4788210642744754869_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316087040_1824940477864662_292982772403509452_n.jpg)
+
+Once happy with jig alignment, tape them down and drill your holes through inner dome / counter sink them from the outside. 
+You should have hole alignments that look like this:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315534893_528478672517076_4788210642744754869_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316087040_1824940477864662_292982772403509452_n.jpg)
 
