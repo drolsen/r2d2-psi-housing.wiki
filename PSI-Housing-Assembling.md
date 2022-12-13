@@ -22,8 +22,8 @@ On the back mount ring/jig, pay close attention that one of the mount holes is o
 
 Once happy with jig alignment, tape them down and drill your holes through inner dome / counter sink them from the outside. 
 You should have hole alignments that look like this:
-![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315534893_528478672517076_4788210642744754869_n.jpg)
-![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/316087040_1824940477864662_292982772403509452_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/319267825_523331346403064_8616777001572948737_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317509492_1201782464029332_5118553685878746518_n.jpg)
 
 _Note: Do not put the dome details back on / over the mount holes just yet, you will want to make sure you can assemble the whole housing to dome and that lights work prior to putting dome details back on._
 
