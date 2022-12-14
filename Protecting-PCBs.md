@@ -9,7 +9,7 @@ To ensure that you don't short out your PCBs (or other electronics) on the metal
 ## Protecting PCB Faces
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/318359818_526156269563981_346937041948543604_n.jpg)
 
-We will start by laminate both the top and bottom broad faces of our rings that will sit above and below our PCBs. 
+We will start by laminate both the top and bottom broad faces of our rings that will sit above, below and even around our PCBs. 
 Using clear packing tape, its recommended to use two full layers of tape on each face of the these rings. 
 Two layers of tape is recommended to help ensure a better probability of zero conductivity over the longevity of your droid. 
 
