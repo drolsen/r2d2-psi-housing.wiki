@@ -6,7 +6,7 @@ To ensure that you don't short out your PCBs (or other electronics) on the metal
 - Ring's inner rim that sits around PCB
 
 
-### PCB Faces
+### Protecting PCB Faces
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/318359818_526156269563981_346937041948543604_n.jpg)
 
 We will start by laminate both the top and bottom broad faces of our rings that will sit above and below our PCBs. 
@@ -18,7 +18,7 @@ My tape wasn't wide enough, so I used two strips of tape; trimmed with scissors 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/3317608916_876490143384316_2395026231706026003_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317094268_512909630795330_2491210018818808763_n.jpg)
 
-### PCBs edges
+### Protecting PCB Edges
 Great, now lets protect the rims of our PCBS.
 While most PCB manufacturers will carve a inset brim into its copper layers around where boards are cut, its better to assume that not all have this. 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/318838939_5232705830167123_1553993031189088505_n.jpg)
