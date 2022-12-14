@@ -31,5 +31,5 @@ This will prevent any conductivity to possible exposed copper layers to our ring
 
 Depending on how well you cleaned this ring up, it may be a tighter fit once nail polish is dried. If that is the case, DO NOT force the PCB in, instead you should re-sand and apply nail polish to ring until fits.
 
-## Notes
+### Notes
 When the time comes, make sure you have your PCB aligned correctly before wedging it into place with hex nuts and top layers. You do not want to twist the PCB into place after having wedged it down with hex nuts as you may cause damage to the PCB or laminated layers.
