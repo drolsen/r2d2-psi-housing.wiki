@@ -1,10 +1,13 @@
-## Protecting PCBs
-After you are done polishing the rings, we will want to laminate our rings that will sit below and above our PCBs wedging them in place. This is done to ensure there is no conductivity between the PCB and housing / dome.
+To ensure that you don't short out your PCBs (or other electronics) on the metal rings, we will want to remove conductivity the rings in three areas:
 
-Simply use some clear packing tape to tape up these ring's faces (both top and bottom faces) and use scissors / razor blade to cut off excess tape:
+- Ring face that sits on top of PCB
+- Ring face that sits on bottom of PCB
+- Ring's inner rim that sits around PCB
+
+We will start by laminate the broad faces of our rings that will sit above and and below our PCBs by using some clear packing tape (I recommend two layers on each face): 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/318359818_526156269563981_346937041948543604_n.jpg)
 
-My tape wasn't wide enough, so each face gets two strips of tape and trimmed:
+My tape wasn't wide enough, so I used two strips of tape and trimmed with scissors and a razor blade to cut off excess tape:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317977796_1406509163213428_8660234671834323799_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/3317608916_876490143384316_2395026231706026003_n.jpg)
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317094268_512909630795330_2491210018818808763_n.jpg)
