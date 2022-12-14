@@ -18,4 +18,5 @@ If you have already purchased the aluminum cuts and hardware for the housings th
 
 ## Guides
 [Start with cleaning guide.](https://github.com/drolsen/r2d2-psi-housing/wiki/Cleaning-&-Polishing-Guide)
-[Then move onto assembly guide.](https://github.com/drolsen/r2d2-psi-housing/wiki/PSI-Housing-Assembling)
+[Then PCB protection guide.](https://github.com/drolsen/r2d2-psi-housing/wiki/Protecting-PCBs)
+[Lastly, move onto mount & assembly guide.](https://github.com/drolsen/r2d2-psi-housing/wiki/PSI-Housing-Assembling)
