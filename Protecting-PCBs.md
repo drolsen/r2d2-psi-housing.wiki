@@ -23,13 +23,15 @@ Great, now lets protect the rims of our PCBS.
 While most PCB manufacturers will carve a inset brim into its copper layers around where boards are cut, its better to assume that not all have this. 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/318838939_5232705830167123_1553993031189088505_n.jpg)
 
-In that context, its possible to have layers short out if this copper border is exposed to our rings. To prevent this, I used a clear nail polish around the inner diameter of our ring that sits around our PCB and let it dry. 
+In that context, its possible to have layers short out if this copper border is exposed to our rings. 
+To prevent this, I used a clear nail polish around the inner diameter of our ring that sits around our PCB and let it dry. 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/8987394287987987a_n.jpg)
 
 This will prevent any conductivity to possible exposed copper layers to our ring. 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/319555585_1402661013836825_1077075745110906357_n.jpg)
 
-Depending on how well you cleaned this ring up, it may be a tighter fit once nail polish is dried. If that is the case, DO NOT force the PCB in, instead you should re-sand and apply nail polish to ring until fits.
+Depending on how well you cleaned this ring up, it may be a tighter fit once nail polish is dried. 
+If that is the case, DO NOT force the PCB in, instead you should re-sand and apply nail polish to ring until fits.
 
 ## Notes
 When the time comes, make sure you have your PCB aligned correctly before wedging it into place with hex nuts and top layers. You do not want to twist the PCB into place after having wedged it down with hex nuts as you may cause damage to the PCB or laminated layers.
