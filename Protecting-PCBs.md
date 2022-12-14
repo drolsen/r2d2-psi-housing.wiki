@@ -20,6 +20,7 @@ My tape wasn't wide enough, so I used two strips of tape; trimmed with scissors 
 
 ## Protecting PCB Edges
 Great, now lets protect the rims of our PCBS.
+
 While most PCB manufacturers will carve a inset brim into its copper layers around where boards are cut, its better to assume that not all have this. 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/318838939_5232705830167123_1553993031189088505_n.jpg)
 
