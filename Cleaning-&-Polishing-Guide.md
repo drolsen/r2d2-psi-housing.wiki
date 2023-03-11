@@ -55,5 +55,5 @@ Process is pretty simple, just keep wiping the faces of the rings with the provi
 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/315898095_813747209856105_5100414728027756140_n.jpg)
 
-## Begin assembly 
-With that all done you are now ready to [mount housings to dome and assemble rings](https://github.com/drolsen/r2d2-psi-housing/wiki/PSI-Housing-Assembling)
+## Begin PCB Protecting
+With that all done, you are now ready to move onto the next guide [Protecting PCB boards](https://github.com/drolsen/r2d2-psi-housing/wiki/Protecting-PCBs) 
