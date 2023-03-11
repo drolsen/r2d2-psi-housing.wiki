@@ -73,7 +73,7 @@ To fix this, you are going to want to sand the faces of the HDPE plastic discs n
 You can start to really see the difference between a sanded and non-sanded disc:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/332772115_735177741401193_303923983236180732_n.jpg)
 
-With that, you should now have a really strong diffuse of light now and no if not far less hot spots:
+With that done, you should have a really strong diffuse of light now and no (if not far less) hot spots:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/332243597_498397569165638_1997459237841935092_n.jpg)
 
 Now slip both layers into the bottom ring before the Revvek diffuser like so:
