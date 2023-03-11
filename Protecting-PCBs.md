@@ -36,3 +36,6 @@ If that is the case, DO NOT force the PCB in, instead you should re-sand and app
 
 ## Notes
 When the time comes, make sure you have your PCB aligned correctly before wedging it into place with hex nuts and top layers. You do not want to twist the PCB into place after having wedged it down with hex nuts as you may cause damage to the PCB or laminated layers.
+
+## Begin Dome Mounting
+With that all done you are now ready to [mount housings to dome and assemble rings](https://github.com/drolsen/r2d2-psi-housing/wiki/PSI-Housing-Assembling)
