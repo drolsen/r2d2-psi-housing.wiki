@@ -40,20 +40,13 @@ If a number system for the layers works better for you, the aluminum cut order s
 
 ## Recommended Additional Diffusers & Slop Fixing
 
-While the Revvek diffuser has a lateral movement prevention by means of the o-ring around it, it does have a little play in the back and forth movement. This is intended to be filled with some additional diffusers cut from a plastic milk jug, or wax paper. 
+While the Revvek diffuser has a lateral movement prevention by means of the o-ring around it, it does have a little play in the back and forth movement. This is intended to be filled with some additional diffusers cut from a plastic milk jug (HDPE plastic).
 
 **Just to be super clear, additional diffusers are highly recommended; even in addition to the sanding of the Revvek diffuser.**
 
-For the best results, I recommend the milk jug HDPE plastic. HDPE as it offers a tad more thickness than wax paper and is easier to shape. 
-However wax paper offers less thickness, so if spacing becomes an issue when you more light diffuse:
-
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317807973_668724748299323_2602901868506754770_n.jpg)
 
-If you don't have access to a milk jug, wax paper works too but you will need 6 to 8 layers to match the thickness of a milk jug HDPE.
-
-![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317812521_709400770372802_297146735982680340_n.jpg)
-
-Start by taking the bottom ring of both front and back (ring that touches inner dome surfaces) and place it on the jug or wax paper and trace the inner diameter:
+Start by taking the bottom ring of both front and back (ring that touches inner dome surfaces) and place it on the jug and trace the inner diameter:
 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317812525_840580153942973_990869267024618319_n.jpg)
 
@@ -65,12 +58,25 @@ Now using some sand paper, sand down the edges till its smooth, round and fits i
 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/318019366_459263869657243_5302097468443686604_n.jpg)
 
-You will want 3 or 4 layers of this if using HDPE, 6 to 8 layers if wax paper:
+You will want 4 layers total of this HDPE (2 for front, 2 for back):
 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317684942_2814671452000433_2856938614803422810_n.jpg)
-![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317788225_1293438171509267_840472241200818869_n.jpg)
 
-Slip both layers into the bottom ring before the Revvek diffuser like so:
+You may notice that even with two layers of HDPE plastic, the light still does not diffuse very well:
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317788225_1293438171509267_840472241200818869_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/333089152_722994985899320_4852982149111718972_n.jpg)
+
+To fix this, you are going to want to sand the faces of the HDPE plastic discs now:
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/332600978_755928899324779_2481597104006156114_n.jpg)
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/333078155_481964940814312_1191675855258386980_n.jpg)
+
+You can start to really see the difference between a sanded and non-sanded disc:
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/332772115_735177741401193_303923983236180732_n.jpg)
+
+With that, you should now have a really strong diffuse of light now and no if not far less hot spots:
+![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/332243597_498397569165638_1997459237841935092_n.jpg)
+
+Now slip both layers into the bottom ring before the Revvek diffuser like so:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317832927_547246733505488_8044806570983803111_n.jpg)
 
 Then the Revvek diffuser and o-ring:
