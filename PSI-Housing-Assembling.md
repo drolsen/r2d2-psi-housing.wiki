@@ -46,7 +46,7 @@ While the Revvek diffuser has a lateral movement prevention by means of the o-ri
 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317807973_668724748299323_2602901868506754770_n.jpg)
 
-Start by taking the second from bottom ring (both front and back) and place it on the jug and trace the inner diameter:
+Start by taking the second from bottom ring (from both front and back housings) and place it on the jug and trace the inner diameter:
 
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317812525_840580153942973_990869267024618319_n.jpg)
 
