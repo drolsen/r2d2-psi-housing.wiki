@@ -76,10 +76,10 @@ You can start to really see the difference between a sanded and non-sanded disc:
 With that done, you should have a really strong diffuse of light now and no (if not far less) hot spots:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/332243597_498397569165638_1997459237841935092_n.jpg)
 
-Now slip both layers into the bottom ring before the Revvek diffuser like so:
+Now slip both layers into the second from bottom ring so they rest on the little lip created by thicker rings like so:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317832927_547246733505488_8044806570983803111_n.jpg)
 
-Then the Revvek diffuser and o-ring:
+Drop on the bottom housing ring, large o-ring and finally Revvek diffuser like so:
 ![](https://github.com/drolsen/r2d2-psi-housing/blob/master/assets/317581790_662828062004403_2579013502187709643_n.jpg)
 
 And now any slop in back and forth direction of diffuser is now eliminated and you have the needed diffuse to disperse hot spots from LEDs.
